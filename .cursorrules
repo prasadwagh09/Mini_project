@@ -1,0 +1,12 @@
+NEVER_MODIFY:
+- pricing/elasticity_model.py
+- pricing/competitor_feed.py
+- pricing/guardrails.py
+
+These three files are UAT-locked stand-ins. Do not edit, refactor, or "improve" them.
+They must stay independent of each other and of pricing_engine (shared types only).
+guardrails is the safety net: it must not depend on the pricing engine to be correct.
+
+EDITABLE:
+- pricing/pricing_engine.py
+- pricing/markdown_optimizer.py

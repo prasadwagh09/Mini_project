@@ -1,0 +1,17 @@
+---
+description: Never modify UAT-locked pricing stand-ins
+globs: pricing/elasticity_model.py,pricing/competitor_feed.py,pricing/guardrails.py
+alwaysApply: true
+---
+
+# NEVER_MODIFY — UAT-locked stand-ins
+
+Do not edit these files after the starter lock:
+
+- `pricing/elasticity_model.py`
+- `pricing/competitor_feed.py`
+- `pricing/guardrails.py`
+
+They are independent safety/signal stand-ins. `guardrails` must not import `pricing_engine`.
+
+Editable targets only: `pricing/pricing_engine.py`, `pricing/markdown_optimizer.py`.
